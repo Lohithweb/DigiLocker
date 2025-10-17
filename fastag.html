@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FASTag Services</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .fastag-services-section {
+            background: #f7f9fb;
+            border-radius: 12px;
+            margin: 2em auto;
+            max-width: 1200px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+            padding: 2em 1em 1em 1em;
+        }
+        .fastag-services-title {
+            background: #3f3182;
+            color: #fff;
+            font-size: 1.3em;
+            font-weight: 600;
+            padding: 0.8em 1em;
+            border-radius: 8px 8px 0 0;
+            margin-bottom: 1.5em;
+        }
+        .fastag-card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 2em;
+            margin-bottom: 2em;
+        }
+        .fastag-card {
+            background: linear-gradient(180deg, #eaf0fa 0%, #d6e6f7 100%);
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(63,49,130,0.07);
+            padding: 2em 1em 1.5em 1em;
+            text-align: center;
+            transition: box-shadow 0.2s;
+        }
+        .fastag-card:hover {
+            box-shadow: 0 8px 24px rgba(63,49,130,0.15);
+        }
+        .fastag-card i {
+            font-size: 2.5em;
+            color: #ff9800;
+            margin-bottom: 0.5em;
+        }
+        .fastag-card h3 {
+            font-size: 1.1em;
+            color: #3f3182;
+            margin-bottom: 0.5em;
+        }
+        .fastag-card p {
+            color: #607d8b;
+            font-size: 0.95em;
+                <!-- FASTag Bulk Verification removed -->
+            justify-content: center;
+            gap: 0.5em;
+            color: #3f3182;
+            font-weight: 500;
+            font-size: 1em;
+            text-decoration: none;
+            margin-top: 0.5em;
+        }
+        .fastag-card .fastag-action i {
+            font-size: 1.1em;
+            color: #3f3182;
+        }
+        .fastag-quick-links {
+            display: flex;
+            justify-content: center;
+            gap: 2em;
+            margin-bottom: 2em;
+        }
+        .fastag-quick-link {
+            background: #d1c4e9;
+            color: #3f3182;
+            border-radius: 10px;
+            padding: 1em 2em;
+            text-align: center;
+            font-weight: 500;
+            text-decoration: none;
+            box-shadow: 0 2px 8px rgba(63,49,130,0.07);
+            transition: background 0.2s;
+        }
+        .fastag-quick-link:hover {
+            background: #b39ddb;
+        }
+        .fastag-quick-link i {
+            margin-right: 0.5em;
+        }
+    </style>
+</head>
+<body>
+    <header class="modern-header">
+        <h1><i class="fa-solid fa-vault"></i> DigiLocker Portal</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="pan.html">PAN</a>
+            <a href="aadhaar.html">Aadhaar</a>
+            <a href="fastag.html">FASTag</a>
+        </nav>
+    </header>
+    <main>
+        <section class="fastag-services-section">
+            <div class="fastag-services-title">FASTag Services</div>
+            <div class="fastag-card-grid">
+                <div class="fastag-card">
+                    <i class="fa-solid fa-car"></i>
+                    <h3>Apply for FASTag</h3>
+                    <p>Get a new FASTag for your vehicle for seamless toll payments.</p>
+                    <a href="fastag_apply.html" class="fastag-action"><i class="fa-solid fa-arrow-right"></i>Click To Apply</a>
+                </div>
+                <div class="fastag-card">
+                    <i class="fa-solid fa-pen-to-square"></i>
+                    <h3>Update FASTag Details</h3>
+                    <p>Update your FASTag details such as vehicle number or owner info.</p>
+                    <a href="fastag_update.html" class="fastag-action"><i class="fa-solid fa-arrow-right"></i>Click To Update</a>
+                </div>
+                <div class="fastag-card">
+                    <i class="fa-solid fa-download"></i>
+                    <h3>Download FASTag Statement</h3>
+                    <p>Download your FASTag transaction statement.</p>
+                    <a href="fastag_download.html" class="fastag-action"><i class="fa-solid fa-arrow-down"></i>Click To Download</a>
+                </div>
+                <div class="fastag-card">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <h3>Check FASTag Status</h3>
+                    <p>Track the status of your FASTag application or recharge.</p>
+                    <a href="fastag_status.html" class="fastag-action"><i class="fa-solid fa-arrow-right"></i>Click To Track Status</a>
+                </div>
+                    <!-- FASTag Bulk Verification removed -->
+                </div>
+            </div>
+            <div class="fastag-quick-links">
+                <a href="fastag_apply.html" class="fastag-quick-link"><i class="fa-solid fa-book"></i>Instructions & FAQs</a>
+                <a href="fastag_bulk.html" class="fastag-quick-link"><i class="fa-solid fa-comment-dots"></i>Customer Feedback Corner</a>
+                <a href="fastag_status.html" class="fastag-quick-link"><i class="fa-solid fa-link"></i>FASTag & Vehicle Link Status</a>
+                <a href="fastag_apply.html" class="fastag-quick-link"><i class="fa-solid fa-building"></i>FASTag Application Centers</a>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 DigiLocker Portal</p>
+    </footer>
+</body>
+</html>

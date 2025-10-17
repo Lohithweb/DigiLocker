@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CivicConnect - Digital Services Portal</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .btn, .cta-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5em;
+            background: linear-gradient(90deg,#3949ab,#43a047);
+            color: #fff !important;
+            font-weight: 600;
+            font-size: 1.08em;
+            text-decoration: none;
+            margin-top: 0.7em;
+            border-radius: 30px;
+            padding: 0.7em 2em;
+            box-shadow: 0 2px 12px rgba(63,49,130,0.13);
+            border: none;
+            transition: background 0.25s, transform 0.18s;
+            cursor: pointer;
+        }
+        .btn:hover, .cta-btn:hover {
+            background: linear-gradient(90deg,#43a047,#3949ab);
+            color: #ffe7ba !important;
+            transform: translateY(-2px) scale(1.04);
+            box-shadow: 0 6px 24px rgba(63,49,130,0.18);
+        }
+        .service-card {
+            background:#fff;
+            border-radius:12px;
+            box-shadow:0 2px 8px rgba(63,49,130,0.07);
+            padding:2em 1.5em;
+            width:260px;
+            text-align:center;
+            transition:box-shadow 0.2s, transform 0.18s;
+        }
+        .service-card:hover {
+            box-shadow:0 8px 24px rgba(63,49,130,0.15);
+            transform:translateY(-4px) scale(1.03);
+        }
+        body {
+            background: #f7f9fb;
+            margin: 0;
+            font-family: 'Segoe UI', Arial, sans-serif;
+        }
+        .hero-bg {
+            background: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1500&q=80') center/cover no-repeat;
+            position: relative;
+            min-height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .hero-overlay {
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: rgba(255,255,255,0.85);
+        }
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            padding: 4em 2em 2em 2em;
+        }
+        .digital-india-badge {
+            display: inline-block;
+            background: linear-gradient(90deg,#b2f7cc,#ffe7ba);
+            color: #2e7d32;
+            font-weight: 600;
+            border-radius: 20px;
+            padding: 0.4em 1.2em;
+            font-size: 1em;
+            margin-bottom: 1.2em;
+        }
+        .hero-title {
+            font-size: 2.8em;
+            font-weight: 700;
+            background: linear-gradient(90deg,#e53935,#8e24aa,#3949ab,#00897b,#43a047);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-fill-color: transparent;
+            margin-bottom: 0.3em;
+        }
+        .hero-subtitle {
+            font-size: 2em;
+            font-weight: 700;
+            color: #222;
+            margin-bottom: 0.7em;
+        }
+        .hero-desc {
+            font-size: 1.2em;
+            color: #444;
+            margin-bottom: 2em;
+        }
+        .cta-btn {
+            background: #e65100;
+            color: #fff;
+            font-size: 1.2em;
+            font-weight: 600;
+            border: none;
+            border-radius: 8px;
+            padding: 0.8em 2.2em;
+            cursor: pointer;
+            box-shadow: 0 2px 8px rgba(230,81,0,0.08);
+            transition: background 0.2s;
+        }
+        .cta-btn:hover {
+            background: #ff9800;
+        }
+        .navbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: #fff;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+            padding: 1.2em 2em;
+        }
+        .navbar-logo {
+            display: flex;
+            align-items: center;
+            gap: 0.7em;
+        }
+        .navbar-logo img {
+            height: 38px;
+        }
+        .navbar-logo span {
+            font-size: 1.3em;
+            font-weight: 700;
+            color: #3949ab;
+        }
+        .navbar-links {
+            display: flex;
+            gap: 1.2em;
+        }
+        .navbar-link {
+            background: #ffe7ba;
+            color: #e65100;
+            font-weight: 600;
+            border-radius: 20px;
+            padding: 0.4em 1.2em;
+            text-decoration: none;
+            font-size: 1em;
+            transition: background 0.2s;
+        }
+        .navbar-link.active {
+            background: #b2f7cc;
+            color: #2e7d32;
+        }
+        .navbar-link:hover {
+            background: #ffd180;
+        }
+        @media (max-width: 700px) {
+            .hero-title { font-size: 2em; }
+            .hero-subtitle { font-size: 1.3em; }
+            .navbar { flex-direction: column; gap: 1em; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-logo">
+            <img src="logo.png" alt="CivicConnect Logo">
+            <span>CivicConnect</span>
+            <span style="font-size:0.9em;font-weight:400;color:#888;margin-left:0.5em;">Digital Services Portal</span>
+        </div>
+        <div class="navbar-links">
+            <a href="index.html" class="navbar-link active"><i class="fa-solid fa-house"></i> Home</a>
+            <a href="#services" class="navbar-link"><i class="fa-solid fa-building"></i> Services</a>
+        </div>
+    </nav>
+    <div class="hero-bg">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="digital-india-badge">Digital India Initiative</div>
+            <div class="hero-title">Essential Civic Services</div>
+            <div class="hero-subtitle">All in One Place</div>
+            <div class="hero-desc">Access PAN Card updates, DigiLocker management, and FASTag services instantly</div>
+            <a href="#services"><button class="cta-btn">View All Services <i class="fa-solid fa-arrow-right"></i></button></a>
+        </div>
+    </div>
+    <main>
+        <section id="services" style="text-align:center;padding:3em 1em 2em 1em;">
+            <h2 style="font-size:2em;font-weight:700;color:#222;margin-bottom:0.3em;">Our Services</h2>
+            <div style="font-size:1.1em;color:#444;margin-bottom:2em;">Quick access to essential government services</div>
+            <div style="display:flex;justify-content:center;gap:2em;flex-wrap:wrap;max-width:900px;margin:0 auto;">
+                <div class="service-card">
+                    <i class="fa-solid fa-id-card" style="font-size:2em;color:#3949ab;margin-bottom:0.5em;"></i>
+                    <h3 style="color:#263238;font-size:1.2em;margin-bottom:0.5em;">PAN Services</h3>
+                    <p style="color:#607d8b;font-size:1em;margin-bottom:1.2em;">Apply, update, and track your PAN card easily.</p>
+                    <a href="pan.html" class="btn" style="background:linear-gradient(90deg,#e53935,#3949ab);"><i class="fa-solid fa-file-circle-plus"></i>Go to pn</a>
+                </div>
+                <div class="service-card">
+                    <i class="fa-solid fa-address-card" style="font-size:2em;color:#3949ab;margin-bottom:0.5em;"></i>
+                    <h3 style="color:#263238;font-size:1.2em;margin-bottom:0.5em;">Aadhaar Services</h3>
+                    <p style="color:#607d8b;font-size:1em;margin-bottom:1.2em;">Enroll, update, and download your Aadhaar card.</p>
+                    <a href="aadhaar.html" class="btn">Go to Aadhaar</a>
+                </div>
+                <div class="service-card">
+                    <i class="fa-solid fa-car" style="font-size:2em;color:#3949ab;margin-bottom:0.5em;"></i>
+                    <h3 style="color:#263238;font-size:1.2em;margin-bottom:0.5em;">FASTag Services</h3>
+                    <p style="color:#607d8b;font-size:1em;margin-bottom:1.2em;">Apply, recharge, and manage your FASTag.</p>
+                    <a href="fastag.html" class="btn">Go to FASTag</a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer style="background:#3949ab;color:#fff;text-align:center;padding:1em 0;position:relative;width:100%;bottom:0;font-size:1em;">
+        <p>&copy; 2025 CivicConnect Digital Services Portal</p>
+    </footer>
+</body>
+</html>

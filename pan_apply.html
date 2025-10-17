@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apply for PAN Card</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+    .modern-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.5em;
+        background: linear-gradient(90deg,#3949ab,#43a047);
+        color: #fff !important;
+        font-weight: 600;
+        font-size: 1.08em;
+        text-decoration: none;
+        margin-top: 0.7em;
+        border-radius: 30px;
+        padding: 0.7em 2em;
+        box-shadow: 0 2px 12px rgba(63,49,130,0.13);
+        border: none;
+        transition: background 0.25s, transform 0.18s;
+        cursor: pointer;
+    }
+    .modern-btn:hover {
+        background: linear-gradient(90deg,#43a047,#3949ab);
+        color: #ffe7ba !important;
+        transform: translateY(-2px) scale(1.04);
+        box-shadow: 0 6px 24px rgba(63,49,130,0.18);
+    }
+    </style>
+</head>
+<body>
+    <header>
+        
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="pan.html">PAN</a>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2>PAN Application Form</h2>
+            <form action="#" method="post" style="max-width:400px;margin:0 auto;text-align:left;background:#fff;padding:2em;border-radius:10px;box-shadow:0 2px 8px rgba(63,49,130,0.07);">
+                <label for="fullname">Full Name:</label><br>
+                <input type="text" id="fullname" name="fullname" required style="width:100%;padding:0.5em;margin-bottom:1em;"><br>
+                <label for="dob">Date of Birth:</label><br>
+                <input type="date" id="dob" name="dob" required style="width:100%;padding:0.5em;margin-bottom:1em;"><br>
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email" required style="width:100%;padding:0.5em;margin-bottom:1em;"><br>
+                <label for="mobile">Mobile Number:</label><br>
+                <input type="tel" id="mobile" name="mobile" required style="width:100%;padding:0.5em;margin-bottom:1em;"><br>
+                <label for="address">Address:</label><br>
+                <textarea id="address" name="address" required style="width:100%;padding:0.5em;margin-bottom:1em;"></textarea><br>
+                <button type="submit" class="modern-btn">Submit Application</button>
+                <input type="hidden" name="form_type" value="pan_apply">
+            </form>
+        <script>
+            document.querySelector('form').setAttribute('action', 'pan_apply_process.php');
+        </script>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 DigiLocker Portal</p>
+    </footer>
+</body>
+</html>

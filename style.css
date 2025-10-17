@@ -1,0 +1,96 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f7f9fb;
+}
+.modern-header {
+    background: #1a237e;
+    color: #fff;
+    padding: 1.5em 0 1em 0;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+.modern-header h1 {
+    font-size: 2.2em;
+    margin: 0 0 0.5em 0;
+    letter-spacing: 1px;
+}
+nav {
+    margin-top: 0.5em;
+}
+nav a {
+    color: #fff;
+    margin: 0 1em;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+nav a:hover {
+    color: #ffb300;
+}
+.dashboard {
+    padding: 2em 0;
+    text-align: center;
+}
+.dashboard h2 {
+    font-size: 1.7em;
+    margin-bottom: 1.5em;
+    color: #1a237e;
+}
+.service-cards {
+    display: flex;
+    justify-content: center;
+    gap: 2em;
+    flex-wrap: wrap;
+}
+.card {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.07);
+    padding: 2em 1.5em;
+    width: 260px;
+    text-align: center;
+    transition: box-shadow 0.2s;
+}
+.card:hover {
+    box-shadow: 0 8px 24px rgba(26,35,126,0.12);
+}
+.card i {
+    font-size: 2.5em;
+    color: #3949ab;
+    margin-bottom: 0.5em;
+}
+.card h3 {
+    margin: 0.5em 0 0.7em 0;
+    font-size: 1.3em;
+    color: #263238;
+}
+.card p {
+    color: #607d8b;
+    font-size: 1em;
+    margin-bottom: 1.2em;
+}
+.btn {
+    display: inline-block;
+    background: #1a237e;
+    color: #fff;
+    padding: 0.6em 1.2em;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: background 0.2s;
+}
+.btn:hover {
+    background: #3949ab;
+}
+footer {
+    background: #1a237e;
+    color: #fff;
+    text-align: center;
+    padding: 1em 0;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+    font-size: 1em;
+}

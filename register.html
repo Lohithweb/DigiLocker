@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - DigiLocker</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="modern-header">
+        <h1><i class="fa-solid fa-vault"></i> DigiLocker Portal</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="pan.html">PAN</a>
+            <a href="aadhaar.html">Aadhaar</a>
+            <a href="fastag.html">FASTag</a>
+        </nav>
+    </header>
+    <main>
+        <section class="dashboard">
+            <div class="service-cards" style="justify-content:center;">
+                <div class="card">
+                    <i class="fa-solid fa-user-plus"></i>
+                    <h3>Create Account</h3>
+                    <form action="php/register.php" method="post">
+                        <label for="username">Username:</label>
+                        <input type="text" id="username" name="username" required style="width:90%;margin:0.5em 0;padding:0.5em;border-radius:6px;border:1px solid #ccc;">
+                        <label for="password">Password:</label>
+                        <input type="password" id="password" name="password" required style="width:90%;margin:0.5em 0;padding:0.5em;border-radius:6px;border:1px solid #ccc;">
+                        <button type="submit" class="btn" style="width:100%;margin-top:0.5em;">Register</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 DigiLocker Portal</p>
+    </footer>
+</body>
+</html>

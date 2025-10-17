@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Update FASTag Details</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header><h1>Update FASTag Details</h1></header>
+    <main>
+        <form style="max-width:400px;margin:2em auto;background:#fff;padding:2em;border-radius:10px;box-shadow:0 2px 8px rgba(63,49,130,0.07);">
+            <label for="fastag">FASTag Number:</label><br>
+            <input type="text" id="fastag" name="fastag" required style="width:100%;margin-bottom:1em;"><br>
+            <label for="update">Update Field:</label><br>
+            <select id="update" name="update" required style="width:100%;margin-bottom:1em;">
+                <option value="vehicle">Vehicle Number</option>
+                <option value="owner">Owner Name</option>
+            </select><br>
+            <label for="new_value">New Value:</label><br>
+            <input type="text" id="new_value" name="new_value" required style="width:100%;margin-bottom:1em;"><br>
+            <button type="submit" style="background:#3949ab;color:#fff;padding:0.7em 2em;border:none;border-radius:8px;cursor:pointer;">Update</button>
+        </form>
+    </main>
+    <footer><p>&copy; 2025 DigiLocker Portal</p></footer>
+</body>
+</html>
